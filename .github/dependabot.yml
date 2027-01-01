@@ -4,7 +4,7 @@ updates:
   directory: "/"
   versioning-strategy: "increase"
   schedule:
-    interval: monthly
+    interval: quarterly
 
 - package-ecosystem: "github-actions"
   directory: "/"
